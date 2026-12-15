@@ -1,7 +1,8 @@
 """Entry: one funny line about deploying code on a Friday.
 
 The joke: a Friday deploy is not optimism, it is evidence
-planting — Monday's standup gets a crime scene to investigate.
+planting — Monday's standup gets a crime scene to investigate,
+and the deployer gets to be both suspect and detective.
 """
 import os
 
